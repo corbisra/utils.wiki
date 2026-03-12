@@ -6,7 +6,20 @@ this is a guide to a base Python utility to assist in guiding a software design 
  * Ability to allow hot plugins/deployment of version controlled components
  * Generate document from the software design contains from the inception the ability to build a Runbook
 
-It encourages structured libraries for Python packages should be created to encapsulate functionality and allow re-use
+## Structured
+It encourages use of structured libraries for OO languages (.e.g. Python packages) should be created to encapsulate functionality and allow re-use via abstract interfaces
+```mermaid
+graph TD;
+    Root-->Utils;
+    Utils-->src;
+    Utils-->system;
+    Utils-->config;
+```
+
+
+
+##
+
 
 ## To Use 
 1. Download to a root folder
