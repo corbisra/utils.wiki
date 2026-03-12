@@ -15,7 +15,7 @@ Having one point of execution in Python/C++ speak one main() but, allowing multi
     - `python -m utils.src --Module "MyNewPackage" --Class "MyNewClass" -- ...optional`
     - in C++ the `--Module` would be a `.dll` that implements an abstract Factory to inspect and instantiate the class
 
-For the above to work the new package introduced at the root folder must inherit from the common `Processor` abstract or associated base classes. The Main Module will run the root class components of work .e.g. `initialise(), process(), finalise()`
+For the above to work the new package introduced at the root folder must inherit from the common `Processor` abstract or associated base classes; `Reporting, Transformation, Calculation`. The Main Module will run the root class components of work .e.g. `initialise(), process(), finalise()`
   - As a generalisation typically a software system will
     - `initialise()` either get data, or ensure state is ready prior to execution
     - `process()` perform the task this can also be done using a pool of threads
