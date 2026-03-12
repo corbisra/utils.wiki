@@ -1,4 +1,4 @@
-## Python Software Structured Architecture Deployment
+## Object Oriented Software Guidelines & Deployment -- using Python
 ## Scope
 This is simply a guide to assist a software design or refactoring (Python or any other OO language), demonstrating the ability to build an ecosystem from the ground up and or, refactor an existing system. This can be implemented with a series of steps e.g. its unrealistic to have an ideal software system at the very start but, this demo shows the steps that would guide such a decision.
 
