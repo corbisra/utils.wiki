@@ -20,6 +20,8 @@ For the above to work the new package introduced at the root folder must inherit
     - `initialise()` either get data, or ensure state is ready prior to execution
     - `process()` perform the task this can also be done using a pool of threads
     - `finalise()` cross check everything ran ok and or save down
+  - The package can then be built as a wheel and deployed with pip
+    - this way functionality across Transformational, Reporting and other components can be version, tested and deployed using a CI/CD pipeline
 
 ## Extension
 The Extension and creation of new packages should expose a common interface allowing the above reflection and associated properties of this framework to expose it. 
