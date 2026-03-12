@@ -1,6 +1,9 @@
 ## Python Software Structured Architecture Deployment
 ## Scope
-this is a guide to a base Python utility to assist in guiding a software design (Python or any other OO language) allowing not only vertical but horizontal scaling of the code base using minimum effort.
+This is simply a guide to assist a software design (Python or any other OO language) demonstrating the ability build an ecosystem from the ground up. The process can be implemented with a series of steps e.g. its unrealistic to have an ideal system at the very start but in this demo shows the steps that would guide such a decision.
+
+## Goal
+When designed correctly a software ecosystem should scale both vertically & horizontally with minimum effort. Provided the right loose coupling is in place
 
  * Object Oriented to leverage the re-use ability and deployments encapsulated software components
  * Ability to allow hot plugins/deployment of version controlled components
