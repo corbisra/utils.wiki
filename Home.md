@@ -46,8 +46,8 @@ the build run book feature is executed from the command line:
 
 this will then produce a list of all classes and extract the __docs__ for associated documentation
 
-### General utlities
-Contained herein is also an example of the Logger and SytemUtils (for config access) these classes are implemented as `Singletons`. This ensures that only one log exists for the entire process and the log format is consistent respecting the standard `INFO,DEBUG,CRITICAL,WARNING' log entries which can be processed offline for stats and process checks.
+### General Utlities
+Contained herein is also an example of the `LoggingUtils` and `SystemUtils` for logging and config respectively. These classes are implemented as `Singletons`. This ensures that only one log exists for the entire process and the log format is consistent respecting the standard `INFO,DEBUG,CRITICAL,WARNING` log entries which can be processed offline for stats and process checks.
 
 ## To Use 
 1. Download to a root folder
