@@ -18,22 +18,23 @@ Having one point of execution in Python/C++ speak one main() but, allowing multi
 for the above to work the new package introduced at the root folder must inherit from the common `Processor` abstract or associated base classes. 
 
 ## Extension
-The Extension and creation of new packages should expose a common interface allowing the above reflection and associated prooperties of this framework to expose it.
+The Extension and creation of new packages should expose a common interface allowing the above reflection and associated properties of this framework to expose it. 
+
+Additional this demo also demonstrates the usage of a common config that not only directs the ENVIROMENT PROD, DEV etc but also can drive the runtime.
 
 ## Structured
 It encourages use of structured libraries for OO languages (.e.g. Python packages) should be created to encapsulate functionality and allow re-use via abstract interfaces
-```mermaid
-graph TD;
-    Root-->Utils;
-    Utils-->src;
-    Utils-->system;
-    Utils-->config;
+```mermaid   
+    classDiagram
+    Processor <|-- Reporting
+    Processor <|-- Transformation
+    Processor <|-- Calculation
+    class Processor{
+       +initialise()
+       +process()
+       +finalise()
+    }
 ```
-
-
-
-##
-
 
 ## To Use 
 1. Download to a root folder
