@@ -13,7 +13,7 @@ When designed correctly a software ecosystem should scale both vertically & hori
 Having one point of execution in Python/C++ speak one main() but, allowing multiple functionality. This is possible using Reflection and associated features `Introspection, Run-Time type information`. 
   - this package shows how this can be done in any language particularly python:
     - `python -m utils.src --Module "MyNewPackage" --Class "MyNewClass" -- ...optional`
-    - `in C++ the Module would be a .dll with implementing an abstract Factory to inspect and instantiate the class, (Python does this much easier)`
+    - in C++ the `--Module` would be a `.dll` that implements an abstract Factory to inspect and instantiate the class
 
 for the above to work the new package introduced at the root folder must inherit from the common `Processor` abstract or associated base classes. 
 
