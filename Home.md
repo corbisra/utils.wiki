@@ -40,7 +40,7 @@ It encourages use of structured libraries for OO languages (.e.g. Python package
 the build run book feature is executed from the command line:
   - `python -m utils.src --Module "BuildRunbook" --Packages "MyNewPackage,MyLatestPackage"`
 
-this will then produce a list of all classes and extract the __docs__ for assiociated documentation
+this will then produce a list of all classes and extract the __docs__ for associated documentation
 
 ## To Use 
 1. Download to a root folder
