@@ -1,6 +1,6 @@
 ## Python Software Structured Architecture Deployment
 ## Scope
-This is simply a guide to assist a software design (Python or any other OO language), demonstrating the ability build an ecosystem from the ground up. The process can be implemented with a series of steps e.g. its unrealistic to have an ideal software system at the very start but, this demo shows the steps that would guide such a decision.
+This is simply a guide to assist a software design (Python or any other OO language), demonstrating the ability to build an ecosystem from the ground up. The process can be implemented with a series of steps e.g. its unrealistic to have an ideal software system at the very start but, this demo shows the steps that would guide such a decision.
 
 ## Goal
 When designed correctly a software ecosystem should scale both vertically & horizontally with minimum effort. Provided `loose coupling` is in place see [OO Tips](https://github.com/corbisra/general/wiki/Object-Oriented-Programming-%E2%80%90-Why,-What-and-How). Why Object Oriented:
