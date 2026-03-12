@@ -17,9 +17,9 @@ Having one point of execution in Python/C++ speak one main() but, allowing multi
 
 For the above to work the new package introduced at the root folder must inherit from the common `Processor` abstract or associated base classes. The Main Module will run the root class components of work .e.g. `initialise(), process(), finalise()`
   - As a generalisation typically a software system will
-    - initialise () either get data, or ensure state is ready prior to execution
-    - process() perform the task this can also be done using a pool of threads
-    - finalise() cross check everything ran ok and or save down
+    - `initialise()` either get data, or ensure state is ready prior to execution
+    - `process()` perform the task this can also be done using a pool of threads
+    - `finalise()` cross check everything ran ok and or save down
 
 ## Extension
 The Extension and creation of new packages should expose a common interface allowing the above reflection and associated properties of this framework to expose it. 
