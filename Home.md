@@ -20,7 +20,7 @@ for the above to work the new package introduced at the root folder must inherit
 ## Extension
 The Extension and creation of new packages should expose a common interface allowing the above reflection and associated properties of this framework to expose it. 
 
-Additional this demo also demonstrates the usage of a common config that not only directs the ENVIROMENT PROD, DEV etc but also can drive the runtime.
+Additional this demo also demonstrates the usage of a common config using `json` that not only directs the ENVIROMENT;PROD,DEV etc but also can drive the runtime config of specific components, (objects).
 
 ## Structured
 It encourages use of structured libraries for OO languages (.e.g. Python packages) should be created to encapsulate functionality and allow re-use via abstract interfaces
@@ -29,12 +29,18 @@ It encourages use of structured libraries for OO languages (.e.g. Python package
     Processor <|-- Reporting
     Processor <|-- Transformation
     Processor <|-- Calculation
+    Reporting <|-- BuildRunbook
     class Processor{
        +initialise()
        +process()
        +finalise()
     }
 ```
+
+the build run book feature is executed from the command line:
+  - `python -m utils.src --Module "BuildRunbook" --Packages "MyNewPackage,MyLatestPackage"`
+
+this will then produce a list of all classes and extract the __docs__ for assiociated documentation
 
 ## To Use 
 1. Download to a root folder
