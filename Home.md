@@ -5,7 +5,7 @@ This is simply a guide to assist a software design or refactoring (Python or any
 ## Goal
 When designed correctly a software ecosystem should scale both vertically & horizontally with minimum effort. Provided `loose coupling` is in place see [OO Tips](https://github.com/corbisra/general/wiki/Object-Oriented-Programming-%E2%80%90-Why,-What-and-How). Why Object Oriented:
 
- * To leverage the ability to re-use components and, deployment well tested encapsulated components
+ * To leverage the ability to re-use components and, deployment of well tested encapsulated components
  * Ability to allow hot plugins/deployment of version controlled components
  * Generate documentation from the software itself `ability to build a Runbook`
  * ...
