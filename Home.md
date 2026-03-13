@@ -22,7 +22,7 @@ For the above to work the new package introduced at the root folder must inherit
     - `finalise()` cross check everything ran ok and or save down
   - The package can then be built as a wheel and deployed with pip
     - this way functionality across Transformational, Reporting and other components can be version, tested and deployed using a CI/CD pipeline
-  - `tip in Python not everything has to be built as a wheel` this can be done in baby steps
+  - `tip: not everything in Python has to be built as a wheel` this can be done in baby steps
     - when refactoring it may be too much to take-on immediate packaging deployment 
        - with this library and code `it is not necessary to build wheels` play with it and see how this is the goal behind this software (it enforces the structure but no wheel necessary)
 ## Extension
