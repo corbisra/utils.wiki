@@ -19,7 +19,7 @@ Having one point of execution in Python/C++ speak `one main()` in parallel, supp
 For the above to work the new package introduced at the root folder must inherit from the common `Processor` abstract or associated base classes; `Reporting, Transformation, Calculation`. The Main Module will run the root class components of work .e.g. `initialise(), process(), finalise()`
   - As a generalisation typically a software system will
     - `initialise()` either get data, or ensure state is ready prior to execution
-    - `process()` perform the task this can also be done using a pool of threads
+    - `process()` perform the task this can also be done using a `pool of threads`
     - `finalise()` cross check everything ran ok and or save down
   - The package can then be built as a wheel and deployed with pip
     - this way functionality across Transformational, Reporting and other components can be version, tested and deployed using a CI/CD pipeline
