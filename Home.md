@@ -34,6 +34,9 @@ Additional this demo also demonstrates the usage of a common config using `json`
 It encourages use of structured libraries for OO languages (.e.g. Python packages) should be created to encapsulate functionality and allow re-use via abstract interfaces
 ```mermaid   
     classDiagram
+    main *--> Processor
+    main *--> LoggingUtils
+    main *--> SystemUtils
     Processor <|-- Reporting
     Processor <|-- Transformation
     Processor <|-- Calculation
@@ -52,6 +55,15 @@ this will then produce a list of all classes and extract the __docs__ for associ
 
 ### General Utlities
 Contained herein is also an example of the `LoggingUtils` and `SystemUtils` for logging and config respectively. These classes are implemented as `Singletons`. This ensures that only one log exists for the entire process and the log format is consistent respecting the standard `INFO,DEBUG,CRITICAL,WARNING` log entries which can be processed offline for stats and process checks.
+
+```mermaid   
+    classDiagram
+    Reporting --> LoggingUtils
+    Transformation --> LoggingUtils
+    Calculation --> LoggingUtils
+    BuildRunbook --> LoggingUtils
+    BuildRunbook --> SystemUtils
+```
 
 ## To Use 
 1. Download to a root folder
