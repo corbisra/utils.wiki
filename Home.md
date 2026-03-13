@@ -25,7 +25,7 @@ For the above to work the new package introduced at the root folder must inherit
     - this way functionality across Transformational, Reporting and other components can be version, tested and deployed using a CI/CD pipeline
   - `tip: not everything in Python has to be built as a wheel` this can be done in baby steps
     - when refactoring it may be too much to take-on immediate packaging deployment 
-       - with this library and code `it is not necessary to build wheels` play with it and see how this is the goal behind this software (it enforces the structure but no wheel necessary)
+       - with this library and code `it is not necessary to build wheels` play with it and see how this is the goal behind this software (it enforces the package structure but no wheel deployments necessary)
 ## Extension
 The Extension and creation of new packages should expose a common interface allowing the above reflection and associated properties of this framework to expose it. 
 
