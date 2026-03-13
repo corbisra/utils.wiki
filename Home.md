@@ -5,9 +5,10 @@ This is simply a guide to assist a software design or refactoring (Python or any
 ## Goal
 When designed correctly a software ecosystem should scale both vertically & horizontally with minimum effort. Provided `loose coupling` is in place see [OO Tips](https://github.com/corbisra/general/wiki/Object-Oriented-Programming-%E2%80%90-Why,-What-and-How). Why Object Oriented:
 
- * To leverage the re-use ability and deployments encapsulated software components
+ * To leverage the ability to re-use components and, deployment well tested encapsulated components
  * Ability to allow hot plugins/deployment of version controlled components
  * Generate documentation from the software itself `ability to build a Runbook`
+ * ...
 
 ## Execution
 Having one point of execution in Python/C++ speak `one main()` in parallel, supporting multiple functionality. This is possible using Reflection and associated features `Introspection, Run-Time type information`. 
@@ -28,7 +29,7 @@ For the above to work the new package introduced at the root folder must inherit
 ## Extension
 The Extension and creation of new packages should expose a common interface allowing the above reflection and associated properties of this framework to expose it. 
 
-Additional this demo also demonstrates the usage of a common config using `json` that not only directs the ENVIROMENT;PROD,DEV etc but also can drive the runtime config of specific components, (objects).
+Additional this demo also demonstrates the usage of a common config using `json` that not only directs the ENVIROMENT;`PROD,DEV` etc but also can drive the runtime config of specific components, (objects).
 
 ## Structured
 It encourages use of structured libraries for OO languages (.e.g. Python packages) should be created to encapsulate functionality and allow re-use via abstract interfaces
