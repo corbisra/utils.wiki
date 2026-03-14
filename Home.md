@@ -70,3 +70,6 @@ Contained herein is also an example of the `LoggingUtils` and `SystemUtils` for 
 1. Download to a root folder
 2. from the root folder run `runner_prod.bat` using:
    - `runner_prod.bat --Module utils.src --Class Reporting --Debug 0`
+3. To add your own package:
+   - in the root folder create the folder and name it the package you want
+   - inside that folder add the respective __init__.py file and classes inheriting from the abstract classes mentioned above
